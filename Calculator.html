@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Two-Number Calculator</title>
+</head>
+<body>
+<div class="whole">
+<h2>Simple Calculator</h2>
+
+Number 1: <input type="text" id="num1"><br><br>
+Number 2: <input type="text" id="num2"><br><br>
+
+<button class="lid" onclick="calculate('+')">+</button>
+<button class="lid"  onclick="calculate('-')">-</button>
+<button class="lid"  onclick="calculate('*')">*</button>
+<button class="lid" onclick="calculate('/')">/</button>
+
+<style>
+    .lid{
+    background-color: #04AA6D;
+    font-size: 12px;
+    border-radius: 8px;
+    border: 2px solid #555555;;
+    }
+    .whole{
+      background: linear-gradient(to right, rgb(20, 56, 198,0.5), rgb(31, 148, 91,0.5));
+      background-attachment: scroll;
+      background-size: cover;
+    }
+</style>
+
+<p>Result: <span id="result"></span></p>
+
+<!-- Link to external JS file -->
+<script src="cal.js"></script>
+
+</div>
+</body>
+</html>
